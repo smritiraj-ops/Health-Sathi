@@ -124,3 +124,15 @@ To deploy this app live:
 This project is open-source and available under the MIT License.
 
 *Powered by Google Gemini* ✨
+---
+
+## Original Project Credit
+
+This project is based on the original Health-Sathi
+project developed by Sanish Bhagat.
+
+Original Repository:
+https://github.com/sanish-bhagat/Health-Sathi
+
+Further modifications and enhancements are maintained
+in this repository.
